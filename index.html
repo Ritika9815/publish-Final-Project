@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar-top">
+    <div class="nav-container">
+      <div class="logo">Ritika</div>
+      <div class="menu-toggle" id="mobile-menu">&#9776;</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header Section -->
+  <header class="header" id="about">
+  <img src="Images/imageprofile.jpg" alt="My Photo" class="profile-pic" />
+  <div class="about-text">
+    <h1>About Me</h1>
+    <p>Hi, I'm Ritika — a passionate Computer Programming student at Georgian College.</p>
+    <p>I specialize in creating responsive websites using HTML, CSS, and JavaScript. I'm also exploring backend development with PHP and MySQL, and programming with C# for desktop applications.</p>
+    <p>Beyond coding, I enjoy collaborating on team projects, solving problems, and continuously learning about new technologies and tools like Git, GitHub, and Visual Studio Code.</p>
+    <p>My goal is to become a full-stack developer and contribute to building meaningful digital experiences.</p>
+  </div>
+</header>
+
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Php & My Sql</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project">
+        <img src="Images/imageProject1.jpeg" alt="Screenshot of my Pizza ordering Website">
+        <div>
+          <h3>Pizza Ordering Website</h3>
+          <p>This project involved designing and building a fully functional pizza ordering website that allows users to customize and place pizza orders through an intuitive online form. The goal was to create a responsive and visually appealing user interface using only HTML, CSS, and JavaScript, without any frameworks like Bootstrap.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="Images/imagesproject2.jpg.png" alt="Screenshot of NIntendo Game Boy">
+        <div>
+          <h3>Nintendo Game Boy</h3>
+          <p>This project is a retro-themed website highlighting the legacy of the Game Boy using pure HTML/CSS/JS.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="Images/imagesproject3.jpg.png" alt="Screenshot of my Arduino Mood light">
+        <div>
+          <h3>Arduino Mood Light</h3>
+          <p>Created an RGB Mood Light using IR remote, LCD screen and Arduino.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="Images/imagesprojects4.png" alt=" Screenshot of CSS Zen Garden">
+        <div>
+          <h3>CSS Zen Garden</h3>
+          <p>A reimagined page using only CSS to visually transform a shared HTML template.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="your@email.com" required />
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" placeholder="Your message..." rows="4" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; Ritika's Portfolio</p>
+  </footer>
+</body>
+</html>
+
+
+
+
